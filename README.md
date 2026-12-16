@@ -38,17 +38,25 @@
 1. 把 `chusan_restart.dll` 和 `chusan_restart.ini` 复制到 `D:\CHUNITHM\bin\`。
 2. 编辑 `CHUNITHM\bin\start.bat`，找到以下内容
 rem check if duolinguo.dll exists
+
 if exist "duolinguo.dll" (
+
     echo Found duolinguo.dll, injecting...
+    
     inject_x86.exe -d -k chusanhook.dll -k duolinguo.dll chusanApp.exe
+    
 ) else (
+
     rem echo duolinguo.dll not found. Proceeding without it...
+    
     inject_x86.exe -d -k chusanhook.dll chusanApp.exe
+    
 )
+
    在两处-k chusanhook.dll chusanApp.exe后添加“ -k chusan_restart.dll chusanApp.exe”（去掉引号，包括空格）
    
-3. 运行 `start.bat`。
-4. 检查 `D:\CHUNITHM\bin\chusan_restart.log`。出现这行文字表示安装成功：ready: quick restart is active
+4. 运行 `start.bat`。
+5. 检查 `D:\CHUNITHM\bin\chusan_restart.log`。出现这行文字表示安装成功：ready: quick restart is active
   
 
 ## 如何使用
