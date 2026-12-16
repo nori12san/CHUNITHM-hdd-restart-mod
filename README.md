@@ -41,15 +41,15 @@ rem check if duolinguo.dll exists
 
 if exist "duolinguo.dll" (
 
-    echo Found duolinguo.dll, injecting...
+   echo Found duolinguo.dll, injecting...
     
-    inject_x86.exe -d -k chusanhook.dll -k duolinguo.dll chusanApp.exe
+   inject_x86.exe -d -k chusanhook.dll -k duolinguo.dll chusanApp.exe
     
 ) else (
 
-    rem echo duolinguo.dll not found. Proceeding without it...
+   rem echo duolinguo.dll not found. Proceeding without it...
     
-    inject_x86.exe -d -k chusanhook.dll chusanApp.exe
+   inject_x86.exe -d -k chusanhook.dll chusanApp.exe
     
 )
 
