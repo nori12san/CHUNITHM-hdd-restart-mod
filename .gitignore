@@ -1,0 +1,17 @@
+# Zig build caches
+zig-cache-global/
+zig-cache-local/
+
+# Linker/import library produced by the DLL build
+chusan_restart.lib
+
+# Test binaries and logs
+tests/*.exe
+tests/*.dll
+tests/*.lib
+tests/*.pdb
+tests/*.log
+tests/chusan_restart.ini
+
+# Runtime log next to the injectable DLL
+chusan_restart.log
