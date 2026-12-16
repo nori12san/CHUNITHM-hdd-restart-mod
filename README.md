@@ -37,6 +37,7 @@
 
 1. 把 `chusan_restart.dll` 和 `chusan_restart.ini` 复制到 `D:\CHUNITHM\bin\`。
 2. 编辑 `CHUNITHM\bin\start.bat`，找到以下内容
+
 rem check if duolinguo.dll exists
 
 if exist "duolinguo.dll" (
